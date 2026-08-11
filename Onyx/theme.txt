@@ -1,0 +1,30 @@
+title-text: ""
+desktop-color: "#0F0F0F"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
+terminal-border: "0"
+
++ boot_menu {
+    width = 100%
+    height = 100%
+    left = 0%
+    top = 0%
+    item_height = 64
+    item_spacing = 8
+    item_font = "OxygenMono"
+    item_color = "#5F5F5F"
+    selected_item_color = "#E8E8E8"
+}
+
++ label {
+    width = 4%
+    left = 96%
+    top = 96%
+    align = "center"
+    id = "__timeout__"
+    text = "%ds"
+    font = "OxygenMono"
+    color = "#5F5F5F"
+}
